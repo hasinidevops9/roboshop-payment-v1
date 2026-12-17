@@ -16,6 +16,6 @@ clean:
 	find . -type d -name __pycache__ -exec rm -rf {} + 2>/dev/null || true
 
 helm-install:
-	helm repo add roboshop s3://rdb90-helm/ --force-update
+	helm repo add roboshop s3://rdbh3-helm/ --force-update
 	helm repo update
 	helm upgrade -i $(component) roboshop/roboshop -f helm/$(env).yaml
